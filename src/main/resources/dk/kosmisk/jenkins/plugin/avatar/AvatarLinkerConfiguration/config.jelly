@@ -1,0 +1,11 @@
+<?jelly escape-by-default='true'?>
+<j:jelly xmlns:j="jelly:core" xmlns:f="/lib/form">
+    <f:section title="Avatar Linker">
+        <f:entry title="Avatar URL" field="avatarUrl">
+            <f:textbox />
+        </f:entry>
+        <f:entry title="Avatar URL Allow Empty substitutions" field="avatarUrlAllowEmpty">
+            <f:checkbox />
+        </f:entry>
+    </f:section>
+</j:jelly>

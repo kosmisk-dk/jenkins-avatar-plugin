@@ -1,0 +1,18 @@
+<div>
+    URL template for avatars.
+
+    Supported variables:
+    <dl>
+        <dt>{id}</dt><dd>The login fo the user</dd>
+        <dt>{username}</dt><dd>The login fo the user</dd>
+        <dt>{fullName}</dt><dd>The full name of the user</dd>
+        <dt>{email}</dt><dd>The (optional) email of the user</dd>
+        <dt>{w}</dt><dd>The requested width</dd>
+        <dt>{h}</dt><dd>The requested height</dd>
+    </dl>
+
+    Additional {?:digest}, where digests are any digest (alphanumeric and single dashes) your Java supports.
+
+    Example:
+    <pre>https://gravatar.com/avatar/{email:sha-256}</pre>
+</div>
